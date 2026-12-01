@@ -1,3 +1,10 @@
+# 2.0.15 - Valheim 1.0.32 Update & Quick-Transfer Fix
+* **Quick-Transfer Null Guards (`Features/QuickTransfer.cs`)**:
+  * Guarded `QuickTransfer.UseItemPatch.Prefix` against null `item.m_shared`, null inventory backing lists, and null `m_moveItemEffects.m_effectPrefabs` (resolves `FASTITEMTRANSFER-5`).
+* **Dependency & Engine Alignment**:
+  * Updated internalized dependency `Vapok.Valheim.Common` to 3.1032.1.
+  * Updated `JotunnLib` to 2.30.3 and aligned game assembly references to Valheim 1.0.32.
+
 # 2.0.14 - Valheim 1.0.30 Update & Dependency Alignment
 * **Dependency & Engine Alignment**:
   * Updated internalized dependency `Vapok.Valheim.Common` to 3.1030.1.
