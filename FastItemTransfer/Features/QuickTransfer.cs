@@ -146,7 +146,7 @@ public static class QuickTransfer
             if (!_processingRightClick)
                 return true;
 
-            if (_toInventory == null || _fromInventory == null || _inventoryGuiInstance == null || item == null)
+            if (_toInventory == null || _toInventory.m_inventory == null || _fromInventory == null || _fromInventory.m_inventory == null || _inventoryGuiInstance == null || item == null || item.m_shared == null)
                 return true;
 
             int originalStack = item.m_stack;
@@ -154,7 +154,7 @@ public static class QuickTransfer
 
             if (!_fromInventory.ContainsItem(item) || item.m_stack < originalStack)
             {
-                if (_inventoryGuiInstance.m_moveItemEffects != null && _inventoryGuiInstance.transform != null)
+                if (_inventoryGuiInstance != null && _inventoryGuiInstance.m_moveItemEffects != null && _inventoryGuiInstance.m_moveItemEffects.m_effectPrefabs != null && _inventoryGuiInstance.transform != null)
                 {
                     _inventoryGuiInstance.m_moveItemEffects.Create(_inventoryGuiInstance.transform.position, Quaternion.identity);
                 }
