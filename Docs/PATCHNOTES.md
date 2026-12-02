@@ -1,3 +1,8 @@
+# 2.0.16 - Store Packaging & Dependency Alignment
+* **Dual-Flavor Store Build Pipeline**:
+  * Updated internalized dependency `Vapok.Valheim.Common` to `3.1032.2`.
+  * Added MSBuild `StoreTarget=Hexium` configuration so Thunderstore `Release` builds link the clean public NuGet package while Hexium, Nexus Mods, and GitHub Releases link the guarded `Hexium` build.
+
 # 2.0.15 - Valheim 1.0.32 Update & Quick-Transfer Fix
 * **Quick-Transfer Null Guards (`Features/QuickTransfer.cs`)**:
   * Guarded `QuickTransfer.UseItemPatch.Prefix` against null `item.m_shared`, null inventory backing lists, and null `m_moveItemEffects.m_effectPrefabs` (resolves `FASTITEMTRANSFER-5`).
